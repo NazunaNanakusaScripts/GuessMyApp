@@ -3,10 +3,6 @@
 -- Script For Roblox Studio
 local Players = game:GetService("Players")
 local player = Players.LocalPlayer
-if game.PlaceId ~= 79096589808390 then
-    player:Kick("Wrong Game!")
-    return
-end
 
 local ContentProvider = game:GetService("ContentProvider")
 local TweenService = game:GetService("TweenService")
